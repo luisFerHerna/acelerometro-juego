@@ -28,22 +28,22 @@ Dado que este repositorio contiene únicamente el código fuente y los assets pa
    ```
 2. Navega a la carpeta del proyecto:
 
-```bash
-cd acelerometro-juego
-```
+   ```bash
+   cd acelerometro-juego
+   ```
 3. Reconstruye los archivos de las plataformas (Android/iOS/Linux) ejecutando:
 
-```bash
-flutter create .
-```
+   ```bash
+   flutter create .
+   ```
 4. Descarga las dependencias:
 
-```bash
-flutter pub get
-```
+   ```bash
+   flutter pub get
+   ```
 
 5. Ejecuta el proyecto en tu emulador o dispositivo físico:
 
-```bash
-flutter run
-```
+   ```bash
+   flutter run
+   ```
